@@ -1,11 +1,11 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-11-30T17:14:53Z",
+  "generalva": "2026-12-02T00:06:02Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
-  "termek_db": 436,
-  "keszleten_db": 356,
+  "termek_db": 437,
+  "keszleten_db": 357,
   "keszlet_tipus": "statusz (van/nincs), nem darabszam - a bolt nem ad ki mennyiseget",
   "megjegyzes": "A bolt akkor is engedi a rendelest, ha a termek nincs raktaron, ezert a 'rendelheto' szinte mindig true. A valos keszletinfo: 'keszleten_van' es 'keszlet_statusz'.",
   "azonosito_kulcs": "cikkszam"
@@ -844,9 +844,12 @@
    "rendelheto": true,
    "suly_kg": 0.8,
    "fokep_url": "https://www.solartronics.de/media/image/54/38/b2/INVOLT-mobiler-digitaler-Stromzaehler-230V-16A_IV-DM-01.png",
-   "utolso_modositas": "2026-11-12",
-   "duplikalt_cikkszam": false,
-   "duplikalt_db": 1
+   "utolso_modositas": "2026-11-30",
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/mobiler-digitaler-stromzaehler-zwischenzaehler-230v-16a-schuko-fi/ls-typ-a-kwh-lcd-iv-dm-01"
+   ]
   },
   {
    "url": "https://www.solartronics.de/verlaengerungskabel-konvolut-ruecklaeufer-verschnitt-mit/ohne-pv-stecker-4/6mm2-h07v-k-r-10kg",
@@ -898,9 +901,12 @@
    "rendelheto": true,
    "suly_kg": 0.1,
    "fokep_url": "https://www.solartronics.de/media/image/e7/57/a3/INVOLT-WLAN-Outdoor-Steckdose-16A-IP44-Spritzwassergeschuetzt-IV-WPS-001.jpg",
-   "utolso_modositas": "2026-11-13",
-   "duplikalt_cikkszam": false,
-   "duplikalt_db": 1
+   "utolso_modositas": "2026-11-30",
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/wlan-aussensteckdose-ip44-16a-3840w-smart-plug-mit-strommessung-und-timer-iv-wps-001"
+   ]
   },
   {
    "url": "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/1-10er-pack-cee-kupplung-16a-400-ip44-5-polig-weiblich-mit-klappdeckel-sp-c2-151",
@@ -2901,7 +2907,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/involt-wlan-steckdose-outdoor-alexa-zeitschaltuhr-aussenbereich-smart-steckdose-outdoor-wasserdich-iv-wps-002",
+   "url": "https://www.solartronics.de/involt-wlan-outdoor-doppelsteckdose-ip44-16-a-mit-stromverbrauchsmessung-und-timer-kompatibel-mit-iv-wps-002",
    "cikkszam": "IV-WPS-002",
    "ean": "4068508023941",
    "termek_id": "15297",
@@ -2923,9 +2929,12 @@
    "rendelheto": true,
    "suly_kg": null,
    "fokep_url": "https://www.solartronics.de/media/image/8a/7a/b4/INVOLT-WLAN-Outdoor-Doppelsteckdose-16A-IP44-Schuko-IV-WPS-002.jpg",
-   "utolso_modositas": "2026-11-13",
-   "duplikalt_cikkszam": false,
-   "duplikalt_db": 1
+   "utolso_modositas": "",
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/involt-wlan-steckdose-outdoor-alexa-zeitschaltuhr-aussenbereich-smart-steckdose-outdoor-wasserdich-iv-wps-002"
+   ]
   },
   {
    "url": "https://www.solartronics.de/spannungswandler-12v/fernbedienung/kabel-fernbedienung-mit-display-fuer-blaue-wandler-fs-dr-serie-crd80",
@@ -7113,29 +7122,56 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/solarmodul-200-watt-18v-mono-solarpanel-solarzelle-photovoltaik-1480x675x35-200m18v-1480",
-   "cikkszam": "200M18V-1480",
-   "ean": "4260464596204",
-   "termek_id": "936",
-   "nev": "Solarmodul 200 Watt 18V Mono Solarpanel Solarzelle Photovoltaik 1480x675x35",
+   "url": "https://www.solartronics.de/solarmodul-200-watt-mono-18v-all-black-solarpanel-solarzelle-1270x770x35-m20018b",
+   "cikkszam": "M20018B",
+   "ean": "4068508022838",
+   "termek_id": "9992",
+   "nev": "Solarmodul 200 Watt Mono 18V All-Black Solarpanel Solarzelle 1270x770x35",
    "marka": "solartronics",
-   "ar": 95.14,
-   "netto_ar": 79.95,
+   "ar": 83.24,
+   "netto_ar": 69.95,
    "ar_tipus": "brutto+netto (oldalrol)",
    "tol_ar": false,
    "variansos": false,
-   "kiszereles": "",
+   "kiszereles": "1 Stück",
    "ar_fix": true,
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": false,
-   "keszlet_statusz": "utanpotlas uton",
-   "szallitasi_info": "Lieferzeit ca. 28 Tage",
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
-   "suly_kg": 10.0,
-   "fokep_url": "https://www.solartronics.de/media/image/b5/64/d5/1x200W_mono_18V_solarpanel_solartronics_1.jpg",
-   "utolso_modositas": "2026-11-19",
+   "suly_kg": 11.5,
+   "fokep_url": "https://www.solartronics.de/media/image/ab/fb/a5/M20018C.jpg",
+   "utolso_modositas": "",
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
+  },
+  {
+   "url": "https://www.solartronics.de/solarmodul-200-watt-mono-18v-all-black-solarpanel-solarzelle-1270x770x35-2-stueck-m20018b2",
+   "cikkszam": "M20018B2",
+   "ean": "4068508022869",
+   "termek_id": "9997",
+   "nev": "Solarmodul 200 Watt Mono 18V All-Black Solarpanel Solarzelle 1270x770x35 (2 Stück)",
+   "marka": "solartronics",
+   "ar": 160.53,
+   "netto_ar": 134.9,
+   "ar_tipus": "brutto+netto (oldalrol)",
+   "tol_ar": false,
+   "variansos": false,
+   "kiszereles": "2 Stück (80,27 € * / 1 Stück)",
+   "ar_fix": true,
+   "listaar": null,
+   "akcios": false,
+   "kedvezmeny_szazalek": null,
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
+   "rendelheto": true,
+   "suly_kg": 23.0,
+   "fokep_url": "https://www.solartronics.de/media/image/65/63/3f/M20018C2.jpg",
+   "utolso_modositas": "",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -10450,9 +10486,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": true,
-   "keszlet_statusz": "raktaron",
-   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
+   "keszleten_van": false,
+   "keszlet_statusz": "nincs raktaron (beszerzes alatt)",
+   "szallitasi_info": "Lieferzeit 5-10 Tage",
    "rendelheto": true,
    "suly_kg": 1.6,
    "fokep_url": "https://www.solartronics.de/media/image/94/1b/e2/solartronics_0212031_spannungswandler_12v_300w_2.jpg",
