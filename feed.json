@@ -1,11 +1,11 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-02T00:06:02Z",
+  "generalva": "2026-12-03T05:23:52Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 437,
-  "keszleten_db": 357,
+  "keszleten_db": 359,
   "keszlet_tipus": "statusz (van/nincs), nem darabszam - a bolt nem ad ki mennyiseget",
   "megjegyzes": "A bolt akkor is engedi a rendelest, ha a termek nincs raktaron, ezert a 'rendelheto' szinte mindig true. A valos keszletinfo: 'keszleten_van' es 'keszlet_statusz'.",
   "azonosito_kulcs": "cikkszam"
@@ -28,9 +28,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": false,
-   "keszlet_statusz": "nincs raktaron (beszerzes alatt)",
-   "szallitasi_info": "Lieferzeit 5-10 Tage",
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
    "suly_kg": 1.6,
    "fokep_url": "https://www.solartronics.de/media/image/24/2c/17/H07RN-1-fba-MAIN.jpg",
@@ -811,9 +811,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": false,
-   "keszlet_statusz": "utanpotlas uton",
-   "szallitasi_info": "Lieferzeit 40 Tage",
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
    "suly_kg": 2.5,
    "fokep_url": "https://www.solartronics.de/media/image/1c/35/ef/involt-baustromverteiler-16a-400v-6x230v-schuko-mobiler-stromverteiler-produktbild.jpg",
@@ -822,7 +822,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/involt-mobiler-stromzaehler-230-v-16-a-mit-fi/ls-typ-a-schuko-ip44-iv-dm-01",
+   "url": "https://www.solartronics.de/mobiler-digitaler-stromzaehler-zwischenzaehler-230v-16a-schuko-fi/ls-typ-a-kwh-lcd-iv-dm-01",
    "cikkszam": "IV-DM-01",
    "ean": "4068508024078",
    "termek_id": "15287",
@@ -845,11 +845,8 @@
    "suly_kg": 0.8,
    "fokep_url": "https://www.solartronics.de/media/image/54/38/b2/INVOLT-mobiler-digitaler-Stromzaehler-230V-16A_IV-DM-01.png",
    "utolso_modositas": "2026-11-30",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/mobiler-digitaler-stromzaehler-zwischenzaehler-230v-16a-schuko-fi/ls-typ-a-kwh-lcd-iv-dm-01"
-   ]
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/verlaengerungskabel-konvolut-ruecklaeufer-verschnitt-mit/ohne-pv-stecker-4/6mm2-h07v-k-r-10kg",
@@ -879,7 +876,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/involt-wlan-steckdose-outdoor-ip44-16a-3840w-mit-strommessung-smart-life-tuya-alexa-google-hom-iv-wps-001",
+   "url": "https://www.solartronics.de/wlan-aussensteckdose-ip44-16a-3840w-smart-plug-mit-strommessung-und-timer-iv-wps-001",
    "cikkszam": "IV-WPS-001",
    "ean": "4068508023934",
    "termek_id": "15296",
@@ -902,11 +899,8 @@
    "suly_kg": 0.1,
    "fokep_url": "https://www.solartronics.de/media/image/e7/57/a3/INVOLT-WLAN-Outdoor-Steckdose-16A-IP44-Spritzwassergeschuetzt-IV-WPS-001.jpg",
    "utolso_modositas": "2026-11-30",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/wlan-aussensteckdose-ip44-16a-3840w-smart-plug-mit-strommessung-und-timer-iv-wps-001"
-   ]
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/1-10er-pack-cee-kupplung-16a-400-ip44-5-polig-weiblich-mit-klappdeckel-sp-c2-151",
@@ -2929,12 +2923,9 @@
    "rendelheto": true,
    "suly_kg": null,
    "fokep_url": "https://www.solartronics.de/media/image/8a/7a/b4/INVOLT-WLAN-Outdoor-Doppelsteckdose-16A-IP44-Schuko-IV-WPS-002.jpg",
-   "utolso_modositas": "",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/involt-wlan-steckdose-outdoor-alexa-zeitschaltuhr-aussenbereich-smart-steckdose-outdoor-wasserdich-iv-wps-002"
-   ]
+   "utolso_modositas": "2026-11-30",
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/spannungswandler-12v/fernbedienung/kabel-fernbedienung-mit-display-fuer-blaue-wandler-fs-dr-serie-crd80",
@@ -7144,7 +7135,7 @@
    "rendelheto": true,
    "suly_kg": 11.5,
    "fokep_url": "https://www.solartronics.de/media/image/ab/fb/a5/M20018C.jpg",
-   "utolso_modositas": "",
+   "utolso_modositas": "2026-12-01",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -7171,7 +7162,7 @@
    "rendelheto": true,
    "suly_kg": 23.0,
    "fokep_url": "https://www.solartronics.de/media/image/65/63/3f/M20018C2.jpg",
-   "utolso_modositas": "",
+   "utolso_modositas": "2026-12-01",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -10492,7 +10483,7 @@
    "rendelheto": true,
    "suly_kg": 1.6,
    "fokep_url": "https://www.solartronics.de/media/image/94/1b/e2/solartronics_0212031_spannungswandler_12v_300w_2.jpg",
-   "utolso_modositas": "2026-09-10",
+   "utolso_modositas": "2026-12-01",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
