@@ -1,11 +1,11 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-04T06:11:01Z",
+  "generalva": "2026-12-05T14:35:57Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 437,
-  "keszleten_db": 359,
+  "keszleten_db": 360,
   "keszlet_tipus": "statusz (van/nincs), nem darabszam - a bolt nem ad ki mennyiseget",
   "megjegyzes": "A bolt akkor is engedi a rendelest, ha a termek nincs raktaron, ezert a 'rendelheto' szinte mindig true. A valos keszletinfo: 'keszleten_van' es 'keszlet_statusz'.",
   "azonosito_kulcs": "cikkszam"
@@ -34,7 +34,7 @@
    "rendelheto": true,
    "suly_kg": 1.6,
    "fokep_url": "https://www.solartronics.de/media/image/24/2c/17/H07RN-1-fba-MAIN.jpg",
-   "utolso_modositas": "2026-12-02",
+   "utolso_modositas": "2026-12-04",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -298,9 +298,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": false,
-   "keszlet_statusz": "nincs raktaron (beszerzes alatt)",
-   "szallitasi_info": "Lieferzeit 5-10 Tage",
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
    "suly_kg": 0.57,
    "fokep_url": "https://www.solartronics.de/media/image/5a/a7/33/involt-h07vk-10mm2-verdrahtungsleitung-set-5x1m-einzelader-20-aderendhuelsen-spannungspruefer-vde.jpg",
@@ -817,7 +817,7 @@
    "rendelheto": true,
    "suly_kg": 2.5,
    "fokep_url": "https://www.solartronics.de/media/image/1c/35/ef/involt-baustromverteiler-16a-400v-6x230v-schuko-mobiler-stromverteiler-produktbild.jpg",
-   "utolso_modositas": "2026-12-02",
+   "utolso_modositas": "2026-12-03",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -11379,7 +11379,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/solartronics-cee-adapter-schuko-auf-cee-230v-16a-stecker-kupplung-verteiler-3-polig-weiblich-ip44-91438",
+   "url": "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/solartronics-cee-adapterleitung-schuko-auf-cee-3-polig-16-a-230-v-ip44-40-cm-91438",
    "cikkszam": "91438",
    "ean": "4260464591438",
    "termek_id": "212",
@@ -11401,12 +11401,9 @@
    "rendelheto": true,
    "suly_kg": 1.0,
    "fokep_url": "https://www.solartronics.de/media/image/fe/9e/9c/91438_1.jpg",
-   "utolso_modositas": "2026-07-21",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/solartronics-cee-adapterleitung-schuko-auf-cee-3-polig-16-a-230-v-ip44-40-cm-91438"
-   ]
+   "utolso_modositas": "2026-12-04",
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/stromverteiler-230v-400v/stecker-und-kuplungen/solartronics-cee-schuko-adapter-set-2x1-5m-kabel-stecker-kupplung-verteiler-230v-16a-3-polig-ip44-91926",
