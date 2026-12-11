@@ -1,11 +1,11 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-10T21:08:24Z",
+  "generalva": "2026-12-11T22:12:56Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
-  "termek_db": 439,
-  "keszleten_db": 361,
+  "termek_db": 440,
+  "keszleten_db": 362,
   "keszlet_tipus": "statusz (van/nincs), nem darabszam - a bolt nem ad ki mennyiseget",
   "megjegyzes": "A bolt akkor is engedi a rendelest, ha a termek nincs raktaron, ezert a 'rendelheto' szinte mindig true. A valos keszletinfo: 'keszleten_van' es 'keszlet_statusz'.",
   "azonosito_kulcs": "cikkszam"
@@ -741,6 +741,36 @@
    "duplikalt_db": 1
   },
   {
+   "url": "https://www.solartronics.de/detail/index/sArticle/4708",
+   "cikkszam": "IV-CZ-Set1",
+   "ean": "4068508024030",
+   "termek_id": "15315",
+   "nev": "INVOLT Crimpzangen-Set mit 350 isolierten Kabelschuhen und Verbindern 0,5–6 mm²",
+   "marka": "INVOLT",
+   "ar": 19.49,
+   "netto_ar": 16.38,
+   "ar_tipus": "brutto (netto szamitott, 19% MwSt)",
+   "tol_ar": false,
+   "variansos": false,
+   "kiszereles": "1 Stück",
+   "ar_fix": true,
+   "listaar": null,
+   "akcios": false,
+   "kedvezmeny_szazalek": null,
+   "keszleten_van": true,
+   "keszlet_statusz": "raktaron",
+   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
+   "rendelheto": true,
+   "suly_kg": 1.0,
+   "fokep_url": "https://www.solartronics.de/media/image/56/60/d6/INVOLT-crimpzangen-set-0-5-6mm2-kabelschuhzange-mit-ratschenfunktion-350-kabelschuhe-verbinder-IV-CZ-Set1.png",
+   "utolso_modositas": "2026-12-11",
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzangen-set-mit-350-isolierten-kabelschuhen-und-verbindern-0-5-6-mm2-iv-cz-set1"
+   ]
+  },
+  {
    "url": "https://www.solartronics.de/stromverteiler-230v-400v/involt-h-h-werkzeug-45200-standardpruefer-iv-45200-spannungspruefer/phasenpruefer-bis-250v-gs-geprueft-iv-45200-10",
    "cikkszam": "IV-45200-10",
    "ean": "4068508022913",
@@ -952,7 +982,7 @@
    "rendelheto": true,
    "suly_kg": 0.1,
    "fokep_url": "https://www.solartronics.de/media/image/e7/57/a3/INVOLT-WLAN-Outdoor-Steckdose-16A-IP44-Spritzwassergeschuetzt-IV-WPS-001.jpg",
-   "utolso_modositas": "2026-12-09",
+   "utolso_modositas": "2026-12-10",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -2977,7 +3007,7 @@
    "rendelheto": true,
    "suly_kg": null,
    "fokep_url": "https://www.solartronics.de/media/image/8a/7a/b4/INVOLT-WLAN-Outdoor-Doppelsteckdose-16A-IP44-Schuko-IV-WPS-002.jpg",
-   "utolso_modositas": "2026-12-09",
+   "utolso_modositas": "2026-12-10",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -5676,7 +5706,7 @@
    "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
    "suly_kg": 0.12,
-   "fokep_url": "https://www.solartronics.de/media/image/c2/42/a5/Ka-MC4-2_1.jpg",
+   "fokep_url": "https://www.solartronics.de/media/image/2a/a5/67/ST-Y-K-MAIN.png",
    "utolso_modositas": "2025-11-17",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
@@ -6816,7 +6846,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/detail/index/sArticle/4422",
+   "url": "https://www.solartronics.de/solarmodul-130-watt-mono-18v-bifazial-solarpanel-solarzelle-890x770x35-3-stueck-m13018c3",
    "cikkszam": "M13018C3",
    "ean": "4068508024573",
    "termek_id": "14546",
@@ -7189,7 +7219,7 @@
    "rendelheto": true,
    "suly_kg": 11.5,
    "fokep_url": "https://www.solartronics.de/media/image/ab/fb/a5/M20018C.jpg",
-   "utolso_modositas": "2026-12-07",
+   "utolso_modositas": "2026-12-10",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -7216,7 +7246,7 @@
    "rendelheto": true,
    "suly_kg": 23.0,
    "fokep_url": "https://www.solartronics.de/media/image/65/63/3f/M20018C2.jpg",
-   "utolso_modositas": "2026-12-07",
+   "utolso_modositas": "2026-12-10",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
