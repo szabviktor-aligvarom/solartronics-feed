@@ -1,7 +1,7 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-11T22:12:56Z",
+  "generalva": "2026-12-12T20:55:41Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 440,
@@ -741,7 +741,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/detail/index/sArticle/4708",
+   "url": "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzangen-set-mit-350-isolierten-kabelschuhen-und-verbindern-0-5-6-mm2-iv-cz-set1",
    "cikkszam": "IV-CZ-Set1",
    "ean": "4068508024030",
    "termek_id": "15315",
@@ -764,11 +764,8 @@
    "suly_kg": 1.0,
    "fokep_url": "https://www.solartronics.de/media/image/56/60/d6/INVOLT-crimpzangen-set-0-5-6mm2-kabelschuhzange-mit-ratschenfunktion-350-kabelschuhe-verbinder-IV-CZ-Set1.png",
    "utolso_modositas": "2026-12-11",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzangen-set-mit-350-isolierten-kabelschuhen-und-verbindern-0-5-6-mm2-iv-cz-set1"
-   ]
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/stromverteiler-230v-400v/involt-h-h-werkzeug-45200-standardpruefer-iv-45200-spannungspruefer/phasenpruefer-bis-250v-gs-geprueft-iv-45200-10",
@@ -874,7 +871,7 @@
    "rendelheto": true,
    "suly_kg": 0.35,
    "fokep_url": "https://www.solartronics.de/media/image/6c/31/3d/Orange-Schwarzes-Notfallradio-mit-Solarzelle.jpg",
-   "utolso_modositas": "2026-12-10",
+   "utolso_modositas": "2026-12-11",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -5707,7 +5704,7 @@
    "rendelheto": true,
    "suly_kg": 0.12,
    "fokep_url": "https://www.solartronics.de/media/image/2a/a5/67/ST-Y-K-MAIN.png",
-   "utolso_modositas": "2025-11-17",
+   "utolso_modositas": "2026-12-11",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
