@@ -1,11 +1,11 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-16T01:25:51Z",
+  "generalva": "2026-12-16T16:11:51Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 440,
-  "keszleten_db": 362,
+  "keszleten_db": 360,
   "keszlet_tipus": "statusz (van/nincs), nem darabszam - a bolt nem ad ki mennyiseget",
   "megjegyzes": "A bolt akkor is engedi a rendelest, ha a termek nincs raktaron, ezert a 'rendelheto' szinte mindig true. A valos keszletinfo: 'keszleten_van' es 'keszlet_statusz'.",
   "azonosito_kulcs": "cikkszam"
@@ -7399,9 +7399,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": true,
-   "keszlet_statusz": "raktaron",
-   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
+   "keszleten_van": false,
+   "keszlet_statusz": "utanpotlas uton",
+   "szallitasi_info": "Lieferzeit ca. 90 Tage",
    "rendelheto": true,
    "suly_kg": 13.4,
    "fokep_url": "https://www.solartronics.de/media/image/4d/ef/6b/solartronics_Solarmodul_240_Watt_1580_Mono.jpg",
@@ -7426,9 +7426,9 @@
    "listaar": null,
    "akcios": false,
    "kedvezmeny_szazalek": null,
-   "keszleten_van": true,
-   "keszlet_statusz": "raktaron",
-   "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
+   "keszleten_van": false,
+   "keszlet_statusz": "nincs raktaron (beszerzes alatt)",
+   "szallitasi_info": "Lieferzeit 5-10 Tage",
    "rendelheto": true,
    "suly_kg": 15.02,
    "fokep_url": "https://www.solartronics.de/media/image/95/70/3f/solartronics_monokristallines_Solarmodul_M24036B_808x1580mm.jpg",
@@ -10165,7 +10165,7 @@
   },
   {
    "url": "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1000-watt-ns100012v",
-   "cikkszam": "NS100012V",
+   "cikkszam": "NS1000W12V",
    "ean": "4260464590370",
    "termek_id": "8284",
    "nev": "Spannungswandler NS 12V 1000 Watt",
@@ -10187,8 +10187,11 @@
    "suly_kg": 2.5,
    "fokep_url": "https://www.solartronics.de/media/image/d1/60/16/spannungswandler-ns-12v-1000-watt_1.jpg",
    "utolso_modositas": "2026-12-08",
-   "duplikalt_cikkszam": false,
-   "duplikalt_db": 1
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1000-watt-ns1000w12v"
+   ]
   },
   {
    "url": "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1500-watt-ns15000w12v",
