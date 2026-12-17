@@ -1,7 +1,7 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-16T16:11:51Z",
+  "generalva": "2026-12-17T11:49:57Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 440,
@@ -714,7 +714,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzange-fuer-2-5-10-mm2-7-teilig-cz-25-10",
+   "url": "https://www.solartronics.de/zubehoer/installation/involt-crimpzange-fuer-2-5-10-mm2-7-teilig-cz-25-10",
    "cikkszam": "CZ-25-10",
    "ean": "4068508017827",
    "termek_id": "12270",
@@ -736,9 +736,12 @@
    "rendelheto": true,
    "suly_kg": 0.98,
    "fokep_url": "https://www.solartronics.de/media/image/c9/6e/ab/CZ-25-10-MAIN.jpg",
-   "utolso_modositas": "2026-10-29",
-   "duplikalt_cikkszam": false,
-   "duplikalt_db": 1
+   "utolso_modositas": "",
+   "duplikalt_cikkszam": true,
+   "duplikalt_db": 2,
+   "duplikalt_url_k": [
+    "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzange-fuer-2-5-10-mm2-7-teilig-cz-25-10"
+   ]
   },
   {
    "url": "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzangen-set-mit-350-isolierten-kabelschuhen-und-verbindern-0-5-6-mm2-iv-cz-set1",
