@@ -1,7 +1,7 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-17T11:49:57Z",
+  "generalva": "2026-12-18T11:30:13Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 440,
@@ -736,12 +736,9 @@
    "rendelheto": true,
    "suly_kg": 0.98,
    "fokep_url": "https://www.solartronics.de/media/image/c9/6e/ab/CZ-25-10-MAIN.jpg",
-   "utolso_modositas": "",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzange-fuer-2-5-10-mm2-7-teilig-cz-25-10"
-   ]
+   "utolso_modositas": "2026-12-17",
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/zubehoer/solarstecker/involt-crimpzangen-set-mit-350-isolierten-kabelschuhen-und-verbindern-0-5-6-mm2-iv-cz-set1",
@@ -1252,7 +1249,7 @@
    "rendelheto": true,
    "suly_kg": 0.85,
    "fokep_url": "https://www.solartronics.de/media/image/13/fa/8c/Steckerset-mit-Crimpzange.jpg",
-   "utolso_modositas": "2026-06-22",
+   "utolso_modositas": "2026-12-17",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -1522,7 +1519,7 @@
    "rendelheto": true,
    "suly_kg": 0.91,
    "fokep_url": "https://www.solartronics.de/media/image/75/56/9d/Crimpzangenset-mit-16-Paar-SolarsteckerptK7dBBEJg5pP.jpg",
-   "utolso_modositas": "2026-03-17",
+   "utolso_modositas": "2026-12-17",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -3005,7 +3002,7 @@
    "keszlet_statusz": "raktaron",
    "szallitasi_info": "Sofort versandfertig, Lieferzeit 1-3 Werktage",
    "rendelheto": true,
-   "suly_kg": null,
+   "suly_kg": 0.38,
    "fokep_url": "https://www.solartronics.de/media/image/8a/7a/b4/INVOLT-WLAN-Outdoor-Doppelsteckdose-16A-IP44-Schuko-IV-WPS-002.jpg",
    "utolso_modositas": "2026-12-10",
    "duplikalt_cikkszam": false,
@@ -5734,7 +5731,7 @@
    "rendelheto": true,
    "suly_kg": 1.18,
    "fokep_url": "https://www.solartronics.de/media/image/09/b2/29/solartronics-Solar-Crimping-Tool-Kit-PV-Connectors-Wire-Stripper-Assembly-Tools-SCZ-SET-1.png",
-   "utolso_modositas": "2026-12-08",
+   "utolso_modositas": "2026-12-17",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -7408,7 +7405,7 @@
    "rendelheto": true,
    "suly_kg": 13.4,
    "fokep_url": "https://www.solartronics.de/media/image/4d/ef/6b/solartronics_Solarmodul_240_Watt_1580_Mono.jpg",
-   "utolso_modositas": "2026-12-10",
+   "utolso_modositas": "2026-12-16",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -7435,7 +7432,7 @@
    "rendelheto": true,
    "suly_kg": 15.02,
    "fokep_url": "https://www.solartronics.de/media/image/95/70/3f/solartronics_monokristallines_Solarmodul_M24036B_808x1580mm.jpg",
-   "utolso_modositas": "2026-11-02",
+   "utolso_modositas": "2026-12-16",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
@@ -10167,7 +10164,7 @@
    "duplikalt_db": 1
   },
   {
-   "url": "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1000-watt-ns100012v",
+   "url": "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1000-watt-ns1000w12v",
    "cikkszam": "NS1000W12V",
    "ean": "4260464590370",
    "termek_id": "8284",
@@ -10189,12 +10186,9 @@
    "rendelheto": true,
    "suly_kg": 2.5,
    "fokep_url": "https://www.solartronics.de/media/image/d1/60/16/spannungswandler-ns-12v-1000-watt_1.jpg",
-   "utolso_modositas": "2026-12-08",
-   "duplikalt_cikkszam": true,
-   "duplikalt_db": 2,
-   "duplikalt_url_k": [
-    "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1000-watt-ns1000w12v"
-   ]
+   "utolso_modositas": "2026-12-16",
+   "duplikalt_cikkszam": false,
+   "duplikalt_db": 1
   },
   {
    "url": "https://www.solartronics.de/spannungswandler-12v/wandler-modifizierter-sinus/spannungswandler-ns-12v-1500-watt-ns15000w12v",
