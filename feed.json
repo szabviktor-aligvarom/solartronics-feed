@@ -1,7 +1,7 @@
 {
  "meta": {
   "forras": "https://www.solartronics.de",
-  "generalva": "2026-12-29T13:48:18Z",
+  "generalva": "2026-12-31T13:20:27Z",
   "penznem": "EUR",
   "ar_tipus": "brutto kiskereskedelmi ar (inkl. MwSt), nemet AFA 19%",
   "termek_db": 444,
@@ -6784,7 +6784,7 @@
    "rendelheto": true,
    "suly_kg": 6.35,
    "fokep_url": "https://www.solartronics.de/media/image/a5/36/02/M12018C.jpg",
-   "utolso_modositas": "2026-12-10",
+   "utolso_modositas": "2026-12-28",
    "duplikalt_cikkszam": false,
    "duplikalt_db": 1
   },
